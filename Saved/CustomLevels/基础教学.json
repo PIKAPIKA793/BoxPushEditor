@@ -1,0 +1,426 @@
+﻿{
+	"levelName": "基础教学",
+	"author": "ADMIN",
+	"creationDate": "2026.03.18-17.15.58",
+	"grids": [
+		{
+			"position":
+			{
+				"x": -2,
+				"y": -2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": -1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": 0
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": 1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": 2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": -2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": -1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": 0
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": 1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": 2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": -2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": -1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 0
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": -2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": -1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": 0
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": 1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": 2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": -2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": -1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": 0
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": 1
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": 2
+			},
+			"gridType": 1
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": -3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -2,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -1,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 1,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 2,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": 3
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": -2
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": -1
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": 0
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": 1
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": -3,
+				"y": 2
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": -2
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": -1
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": 0
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": 1
+			},
+			"gridType": 2
+		},
+		{
+			"position":
+			{
+				"x": 3,
+				"y": 2
+			},
+			"gridType": 2
+		}
+	],
+	"gridSize": 100,
+	"placements": [
+		{
+			"position":
+			{
+				"x": 0,
+				"y": -2
+			},
+			"placementType": 1
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 0
+			},
+			"placementType": 3
+		},
+		{
+			"position":
+			{
+				"x": 0,
+				"y": 2
+			},
+			"placementType": 2
+		}
+	]
+}
